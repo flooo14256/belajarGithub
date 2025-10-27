@@ -1,0 +1,5 @@
+#untuk pilih file/folder mana yang gamau ditrack
+Vendor/
+.env
+
+halo
